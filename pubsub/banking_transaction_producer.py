@@ -8,7 +8,7 @@ from datetime import datetime, timezone
 
 from google.cloud import pubsub_v1
 
-# =====================================================
+# =================================================
 # CONFIG
 # =====================================================
 PROJECT_ID = "dev-banking-2026-499415" # replace with your GCP project ID
