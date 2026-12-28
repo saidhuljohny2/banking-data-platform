@@ -64,4 +64,4 @@ substitutions:
   _REGION: us-central1
   _AIRFLOW_VERSION: 2.11.1
   _IMAGE_VERSION: composer-3-airflow-2.11.1-build.6
-  _SERVICE_ACCOUNT: 397735037421-compute@developer.gserviceaccount.com
+  _SERVICE_ACCOUNT: composer-environment-sa@manifest-pulsar-514610-c5.iam.gserviceaccount.com
